@@ -75,16 +75,16 @@
 
 1. 데이터 누락
 
-```javascript
+```json
 {
-  "status": 400,
-  "success": false,
-  "message": "필요한 값이 없습니다."
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다."
 }
 ```
 
 2. 로그인 실패
-```javascript
+```json
 {
     "status": 403,
     "success": false,
@@ -94,10 +94,10 @@
 
 3. 서버 에러
 
-```javascript
+```json
 {
-  "status": 500,
-  "success": false,
-  "message": "서버 에러"
+    "status": 500,
+    "success": false,
+    "message": "서버 에러"
 }
 ```
