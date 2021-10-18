@@ -58,10 +58,10 @@
 
 2. 서버 에러
 
-```javascript
+```json
 {
-  "status": 500,
-  "success": false,
-  "message": "서버 에러"
+    "status": 500,
+    "success": false,
+    "message": "서버 에러"
 }
 ```
