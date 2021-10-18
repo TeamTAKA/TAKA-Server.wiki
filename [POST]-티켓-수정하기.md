@@ -18,7 +18,7 @@
 
 ### Request Body
 
-```json
+```javascript
 {
    "ticket_idx": INT,
    "ticket_img": STRING,
