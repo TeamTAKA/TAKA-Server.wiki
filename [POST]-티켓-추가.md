@@ -35,13 +35,22 @@
    "ticket_img": STRING,
    "ticket_name": STRING,
    "ticket_date": STRING,
-   "ticket_round": INT, //회차가 몇번 봤는지를 의미하는게 맞는지 확인 필요
+   "ticket_time": STRING,
    "ticket_hall": STRING,
    "ticket_seat": STRING,
    "ticket_cast": STRING,
+   "ticket_memo": STRING
 }
 ```
 - user_idx: 유저 인덱스
+- ticket_img: 티켓 이미지
+- ticket_name: 공연 이름
+- ticket_date: 공연 날짜
+- ticket_time: 회차 정보
+- ticket_hall: 공연장 정보
+- ticket_seat: 좌석 정보
+- ticket_cast: 캐스트 정보
+- ticket_memo: 메모
 
 
 <br>
