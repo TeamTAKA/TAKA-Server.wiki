@@ -35,7 +35,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "참여한 프로젝트의 리스트 조회 성공",
+    "message": "티켓 모아보기(메인) 조회 성공",
     "data": 작업중
 }
 ```
