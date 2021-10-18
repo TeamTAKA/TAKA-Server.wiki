@@ -20,7 +20,6 @@
 
 | key       | 설명        | 타입 | 비고     |
 | --------- | ----------- | ---- | -------- |
-| :user_idx | 유저 인덱스 | INT  | NOT NULL |
 | :ticket_idx | 티켓 인덱스 | INT  | NOT NULL |
 
 
