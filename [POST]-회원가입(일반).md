@@ -4,7 +4,7 @@
 <br>
 
 ![회원가입](https://user-images.githubusercontent.com/55133871/137658255-d60a18c6-34c4-4658-b739-6f26f0b2d8f3.png)
-* 
+
 <br>
 <br>
 
