@@ -50,7 +50,7 @@
 
 1. 데이터 누락
 
-```
+```json
 {
   "status": 400,
   "success": false,
@@ -60,7 +60,7 @@
 
 2. 서버 에러
 
-```
+```json
 {
   "status": 500,
   "success": false,
