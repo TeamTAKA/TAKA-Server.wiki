@@ -52,9 +52,9 @@
 
 ```json
 {
-  "status": 400,
-  "success": false,
-  "message": "필요한 값이 없습니다"
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다"
 }
 ```
 
@@ -62,8 +62,8 @@
 
 ```json
 {
-  "status": 500,
-  "success": false,
-  "message": "서버 에러"
+    "status": 500,
+    "success": false,
+    "message": "서버 에러"
 }
 ```
