@@ -1,0 +1,70 @@
+## [GET] 티켓 수정하기
+
+<br>
+<br>
+
+![상세보기](https://user-images.githubusercontent.com/55133871/137658267-f831db1b-cc39-4286-9b9c-6aa93e34fda6.png)
+
+<br>
+<br>
+
+| Method |     URL      |                    기능                    |
+| :----: | :-----------: | :-----------------------------------------: |
+|  GET   | /ticket/:user_idx | 선택한 티켓의 내용을 수정합니다. |
+
+<br>
+<br>
+
+
+### Request Body
+
+```
+{
+작성중
+}
+```
+
+
+<br>
+<br>
+
+
+### Response
+
+
+
+<b> < Success >
+
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "메모 수정 성공"
+}
+```
+
+<br>
+
+
+<b> < Fail >
+
+
+1. 데이터 누락 
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다."
+}
+```
+
+2. 서버 에러
+
+```
+{
+  "status": 500,
+  "success": false,
+  "message": "서버 에러"
+}
+```
