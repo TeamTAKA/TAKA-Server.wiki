@@ -39,7 +39,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "메모 수정 성공"
+    "message": "티켓 수정 성공"
 }
 ```
 
