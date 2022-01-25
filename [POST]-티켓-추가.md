@@ -10,7 +10,7 @@
 
 | Method | URL             | 기능                |
 | :------: | :-----------------------: | :------------------------------: | 
-| POST   | /ticket | 새로운 티켓을 추가합니다. |
+| POST   | /ticket/ | 새로운 티켓을 추가합니다. |
 
 <br>
 <br>
@@ -31,26 +31,30 @@
 
 ```javascript
 {
-   "user_idx": INT,
-   "ticket_img": STRING,
-   "ticket_name": STRING,
-   "ticket_date": STRING,
-   "ticket_time": STRING,
-   "ticket_hall": STRING,
-   "ticket_seat": STRING,
-   "ticket_cast": STRING,
-   "ticket_memo": STRING
+   "userId": INT,
+   "img": STRING,
+   "title_kor": STRING,
+   "title_eng": STRING,
+   "date": STRING,
+   "time": STRING,
+   "hall": STRING,
+   "seat": STRING,
+   "cast": STRING,
+   "seller": STRING,
+   "review": STRING,
 }
 ```
-- user_idx: 유저 인덱스
-- ticket_img: 티켓 이미지
-- ticket_name: 공연 이름
-- ticket_date: 공연 날짜
-- ticket_time: 회차 정보
-- ticket_hall: 공연장 정보
-- ticket_seat: 좌석 정보
-- ticket_cast: 캐스트 정보
-- ticket_memo: 메모
+- userId: 유저 아이디
+- img: 티켓 이미지(컬럼 이름 상관 없음 파일로 판단해유)
+- title_kor: 공연 이름(한글)
+- title_eng: 공연 이름(영어)
+- date: 공연 날짜 정보
+- time: 공연 시간 정보(근데 날짜랑 합치는 게 더 나을 것 같기도 하고..)
+- hall: 공연장 정보
+- seat: 좌석 정보
+- cast: 캐스트 정보
+- seller: 예매처
+- review: 후기
 
 
 <br>
@@ -64,11 +68,22 @@
 {
     "status": 200,
     "success": true,
-    "message": "티켓 추가 성공",
-    "data": 11
+    "data": {
+        "cardId": 1,
+        "userId": "1",
+        "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220126_014326_153044921685.png?alt=media",
+        "playTitleKor": "한글 제목",
+        "playTitleEng": "Eng Title",
+        "playDate": "07/30",
+        "playTime": "20:00",
+        "playHall": "어쩌구공연장 3관",
+        "playSeat": "E열 5번",
+        "playCast": "배우1, 배우2, 배우3",
+        "playSeller": "예스24",
+        "playReview": "리뷰를 어쩌구 저쩌구 남기겠지요? 어쩌구 저쩌구 우아아악"
+    }
 }
 ```
-* data : 추가된 ticket_idx
 
 <br>
 
