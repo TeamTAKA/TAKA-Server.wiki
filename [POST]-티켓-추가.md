@@ -68,22 +68,10 @@
 {
     "status": 200,
     "success": true,
-    "data": {
-        "cardId": 1,
-        "userId": "1",
-        "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220126_014326_153044921685.png?alt=media",
-        "playTitleKor": "한글 제목",
-        "playTitleEng": "Eng Title",
-        "playDate": "07/30",
-        "playTime": "20:00",
-        "playHall": "어쩌구공연장 3관",
-        "playSeat": "E열 5번",
-        "playCast": "배우1, 배우2, 배우3",
-        "playSeller": "예스24",
-        "playReview": "리뷰를 어쩌구 저쩌구 남기겠지요? 어쩌구 저쩌구 우아아악"
-    }
+    "data": 1
 }
 ```
+* data : 추가된 ticket의 id 번호
 
 <br>
 
