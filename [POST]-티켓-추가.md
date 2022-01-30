@@ -31,7 +31,7 @@
 
 ```javascript
 {
-   "userId": INT,
+   "user_id": INT,
    "img": STRING,
    "title_kor": STRING,
    "title_eng": STRING,
@@ -44,7 +44,7 @@
    "review": STRING,
 }
 ```
-- userId: 유저 아이디
+- user_id: 유저 아이디
 - img: 티켓 이미지(컬럼 이름 상관 없음 파일로 판단해유)
 - title_kor: 공연 이름(한글)
 - title_eng: 공연 이름(영어)
