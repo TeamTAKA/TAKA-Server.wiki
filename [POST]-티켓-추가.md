@@ -68,6 +68,7 @@
 {
     "status": 200,
     "success": true,
+    "message" : "티켓 추가 성공"
     "data": 1
 }
 ```
