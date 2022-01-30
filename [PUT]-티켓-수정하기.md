@@ -15,6 +15,16 @@
 <br>
 <br>
 
+### Request Query
+
+| key       | 설명        | 타입 | 비고     |
+| --------- | ----------- | ---- | -------- |
+| :ticket_idx | 티켓 인덱스 | INT  | NOT NULL |
+
+
+<br>
+<br>
+
 
 ### Request Body
 
