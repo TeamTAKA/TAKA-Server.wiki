@@ -20,7 +20,7 @@
 
 | key       | 설명             | 타입 | 비고     |
 | --------- | ---------------- | ---- | -------- |
-| :user_idx | 각 유저의 idx 값 | INT  | NOT NULL |
+| :user_idx | 각 유저의 고유번호 | INT  | NOT NULL |
 
 <br>
 <br>
@@ -35,14 +35,10 @@
 {
     "status": 200,
     "success": true,
-    "message": "티켓 모아보기(리스트) 조회 성공",
+    "message": "전체 티켓 조회 성공",
     "data": 작업중
 }
 ```
-- ticket_idx : 해당 티켓의 인덱스
-- ticket_name: 해당 티켓의 공연 이름 텍스트
-- ticket_img: 해당 티켓의 이미지
-- ticket_date: 해당 티켓의 공연 날짜 텍스트
 
 <br>
 
