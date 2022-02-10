@@ -31,10 +31,10 @@
 
 ```javascript
 {
-   "user_id": INT,
+   "userIdx": INT,
    "img": STRING,
-   "title_kor": STRING,
-   "title_eng": STRING,
+   "titleKor": STRING,
+   "titleEng": STRING,
    "date": STRING,
    "time": STRING,
    "hall": STRING,
@@ -44,10 +44,10 @@
    "review": STRING,
 }
 ```
-- user_id: 유저 아이디
+- userIdx: 유저 아이디
 - img: 티켓 이미지(컬럼 이름 상관 없음 파일로 판단해유)
-- title_kor: 공연 이름(한글)
-- title_eng: 공연 이름(영어)
+- titleKor: 공연 이름(한글)
+- titleEng: 공연 이름(영어)
 - date: 공연 날짜 정보
 - time: 공연 시간 정보(근데 날짜랑 합치는 게 더 나을 것 같기도 하고..)
 - hall: 공연장 정보
@@ -72,7 +72,7 @@
     "data": 1
 }
 ```
-* data : 추가된 ticket의 id 번호
+* data : 추가된 ticket의 idx 번호
 
 <br>
 
