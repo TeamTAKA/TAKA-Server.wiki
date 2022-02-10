@@ -37,18 +37,20 @@
     "success": true,
     "message": "티켓 조회 성공",
     "data": {
-        "userId": "1",
-        "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_113503_695857325570.PNG?alt=media",
-        "playTitleKor": "한글제목",
-        "playTitleEng": "EngTitle",
+        "ticketIdx": 2,
+        "userIdx": 1,
+        "playTitleKor": "한글제",
+        "playTitleEng": "Eng",
         "playDate": "07/30",
         "playTime": "20:00",
-        "playHall": "공연장이름 3관",
+        "playHall": "예스24 3관",
         "playSeat": "E열 5번",
-        "playCast": "배우1, 배우2, 배우3",
-        "playSeller": "인터파크",
-        "playReview": "여기에는 리뷰 내용이 들어갑니다 어쩌구 저쩌구",
-        "ticketId": 10
+        "playCast": "최유하, 최수진, 정경숙",
+        "playSeller": "예스24",
+        "playReview": "내가 어쩌구 저쩌구 말을 해봅니다 어쩌구 저쩌",
+        "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_115317_144640108565.PNG?alt=media",
+        "isDeleted": false,
+        "updatedAt": "2022-02-09T15:00:00.000Z"
     }
 }
 ```
