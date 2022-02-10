@@ -1,4 +1,4 @@
-## 🎫BASE_URL🎫 : 
+## 🎫BASE_URL🎫 : https://asia-northeast3-taka-1dd38.cloudfunctions.net/api
 
 #### 🎫티켓 관련 API
 * [[POST] 티켓 추가](https://github.com/TeamTAKA/TAKA-Server/wiki/%5BPOST%5D-%ED%8B%B0%EC%BC%93-%EC%B6%94%EA%B0%80)
