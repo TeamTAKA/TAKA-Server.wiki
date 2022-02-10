@@ -36,7 +36,20 @@
     "status": 200,
     "success": true,
     "message": "티켓 조회 성공",
-    "data": 작업중
+    "data": {
+        "userId": "1",
+        "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_113503_695857325570.PNG?alt=media",
+        "playTitleKor": "한글제목",
+        "playTitleEng": "EngTitle",
+        "playDate": "07/30",
+        "playTime": "20:00",
+        "playHall": "공연장이름 3관",
+        "playSeat": "E열 5번",
+        "playCast": "배우1, 배우2, 배우3",
+        "playSeller": "인터파크",
+        "playReview": "여기에는 리뷰 내용이 들어갑니다 어쩌구 저쩌구",
+        "ticketId": 10
+    }
 }
 ```
 
