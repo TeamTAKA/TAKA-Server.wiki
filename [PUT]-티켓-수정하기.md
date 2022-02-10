@@ -10,7 +10,7 @@
 
 | Method |     URL      |                    기능                    |
 | :----: | :-----------: | :-----------------------------------------: |
-|  PUT  | /ticket/:ticketId | 선택한 티켓의 내용을 수정합니다. |
+|  PUT  | /ticket/:ticketIdx | 선택한 티켓의 내용을 수정합니다. |
 
 <br>
 <br>
@@ -30,10 +30,9 @@
 
 ```javascript
 {
-   "ticket_id": INT,
    "img": STRING,
-   "title_kor": STRING,
-   "title_eng": STRING,
+   "titleKor": STRING,
+   "titleEng": STRING,
    "date": STRING,
    "time": STRING,
    "hall": STRING,
@@ -43,12 +42,11 @@
    "review": STRING,
 }
 ```
-- ticket_id: 티켓 고유 번호
 - img: 티켓 이미지(컬럼 이름 상관 없음 파일로 판단해유)
-- title_kor: 공연 이름(한글)
-- title_eng: 공연 이름(영어)
+- titleKor: 공연 이름(한글)
+- titleEng: 공연 이름(영어)
 - date: 공연 날짜 정보
-- time: 공연 시간 정보(근데 날짜랑 합치는 게 더 나을 것 같기도 하고..)
+- time: 공연 시간 정보
 - hall: 공연장 정보
 - seat: 좌석 정보
 - cast: 캐스트 정보
@@ -67,11 +65,25 @@
 {
     "status": 200,
     "success": true,
-    "message" : "티켓 수정 성공"
-    "data": 1
+    "message": "티켓 수정 성공",
+    "data": {
+        "ticketIdx": 1,
+        "userIdx": 1,
+        "playTitleKor": "바꾼 제목",
+        "playTitleEng": "Orphans",
+        "playDate": "07/30",
+        "playTime": "20:00",
+        "playHall": "바뀐",
+        "playSeat": "정보로",
+        "playCast": "넘어옵니다",
+        "playSeller": "랄랄루",
+        "playReview": "수정한 리뷰 정보",
+        "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_122204_999034842824.PNG?alt=media",
+        "isDeleted": false,
+        "updatedAt": "2022-02-09T15:00:00.000Z"
+    }
 }
 ```
-* data : 수정된 ticket의 id 번호
 
 
 <br>
