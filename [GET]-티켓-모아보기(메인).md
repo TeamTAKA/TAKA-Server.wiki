@@ -37,7 +37,40 @@
     "status": 200,
     "success": true,
     "message": "전체 티켓 조회 성공",
-    "data": 작업중
+    "data": [
+        {
+            "ticketIdx": 1,
+            "userIdx": 1,
+            "playTitleKor": "제목1",
+            "playTitleEng": "EngTitle1",
+            "playDate": "07/30",
+            "playTime": "20:00",
+            "playHall": "공연장1",
+            "playSeat": "좌석1",
+            "playCast": "캐스트1, 캐스트2, 캐스트3",
+            "playSeller": "판매처1",
+            "playReview": "리뷰 리뷰 리뷰 111",
+            "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_122204_999034842824.PNG?alt=media",
+            "isDeleted": false,
+            "updatedAt": "2022-02-09T15:00:00.000Z"
+        },
+        {
+            "ticketIdx": 3,
+            "userIdx": 1,
+            "playTitleKor": "제목2",
+            "playTitleEng": "EngTitle2",
+            "playDate": "07/30",
+            "playTime": "20:00",
+            "playHall": "공연장2",
+            "playSeat": "좌석2",
+            "playCast": "캐스트4, 캐스트5, 캐스트6",
+            "playSeller": "판매처2",
+            "playReview": "리뷰 리뷰 리뷰 222",
+            "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_122204_999034842824.PNG?alt=media",
+            "isDeleted": false,
+            "updatedAt": "2022-02-09T15:00:00.000Z"
+        }
+    ]
 }
 ```
 
