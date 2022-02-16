@@ -51,7 +51,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "사용 가능한 아이디입니다.",
+    "message": "검색 성공",
     "data" : 작업중
 }
 ```
