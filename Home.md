@@ -7,7 +7,7 @@
 * [[GET] 티켓 모아보기(그룹핑)](https://github.com/TeamTAKA/TAKA-Server/wiki/%5BGET%5D-%ED%8B%B0%EC%BC%93-%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0(%EA%B7%B8%EB%A3%B9%ED%95%91))
 * [[PUT] 티켓 수정하기](https://github.com/TeamTAKA/TAKA-Server/wiki/%5BPUT%5D-%ED%8B%B0%EC%BC%93-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
 * [[DELETE] 티켓 삭제하기](https://github.com/TeamTAKA/TAKA-Server/wiki/%5BDELETE%5D-%ED%8B%B0%EC%BC%93-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)
-* [[GET] 검색](https://github.com/TeamTAKA/TAKA-Server/wiki/%5B%EC%9E%91%EC%97%85%EC%A4%91%5D-%EA%B2%80%EC%83%89)
+* [[GET] 검색](https://github.com/TeamTAKA/TAKA-Server/wiki/%5BGET%5D-%EA%B2%80%EC%83%89)
 
 #### 🎫회원가입 및 로그인
 * [[GET] 아이디 중복 확인](https://github.com/TeamTAKA/TAKA-Server/wiki/%5BGET%5D-%EC%95%84%EC%9D%B4%EB%94%94-%EC%A4%91%EB%B3%B5-%EA%B2%80%EC%82%AC(%EC%9D%BC%EB%B0%98))
