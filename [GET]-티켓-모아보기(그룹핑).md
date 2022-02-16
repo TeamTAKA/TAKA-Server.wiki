@@ -44,23 +44,11 @@
               {
                 "ticketIdx": 4,
                 "playDate": "02/10",
-                "playTime": "20:00",
-                "playHall": "백암아트홀",
-                "playSeat": "C열",
-                "playCast": "유리아, 최고",
-                "playSeller": "예스24",
-                "playReview": "리뷰 하나",
                 "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125359_343173900761.PNG?alt=media",
               },
               {
                 "ticketIdx": 5,
                 "playDate": "02/18",
-                "playTime": "14:30",
-                "playHall": "백암아트",
-                "playSeat": "좌석",
-                "playCast": "배우, 배우",
-                "playSeller": "예스24",
-                "playReview": "리뷰 둘",
                 "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125359_343173900761.PNG?alt=media",
               }
             ]
@@ -72,12 +60,6 @@
               {
                 "ticketIdx": 6,
                 "playDate": "03/11",
-                "playTime": "20:00",
-                "playHall": "드림아트센터",
-                "playSeat": "C열",
-                "playCast": "임찬민, 랑연",
-                "playSeller": "예스24",
-                "playReview": "리뷰 셋",
                 "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125359_343173900761.PNG?alt=media",
               },
             ]
