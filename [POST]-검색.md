@@ -1,4 +1,4 @@
-## [GET] 검색
+## [POST] 검색
 
 <br>
 <br>
@@ -10,7 +10,7 @@
 
 | Method |  URL   |                    기능                     |
 | :----: | :-----: | :-----------------------------------------: |
-|  GET  | /ticket/search/:keyword | 검색 |
+|  POST  | /ticket/search | 검색 |
 
 
 
@@ -32,11 +32,17 @@
 <br>
 <br>
 
-### Request Query
+### Request Body
 
-| key       | 설명             | 타입 | 비고     |
-| --------- | ---------------- | ---- | -------- |
-| :keyword | 검색어 | STRING | NOT NULL |
+```javascript
+{
+    "keyword" : STRING
+}
+```
+
+* url에 한글 들어가는 건 영 아닌 것 같아 POST로 만들었습니다.
+* 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
+* keyword : 검색 키워드
 
 <br>
 <br>
