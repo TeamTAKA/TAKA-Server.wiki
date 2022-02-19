@@ -76,7 +76,7 @@
 {
     "status": 403,
     "success": false,
-    "message": "이미 존재하는 아이디입니다."
+    "message": "이미 사용중인 아이디입니다."
 }
 ```
 
