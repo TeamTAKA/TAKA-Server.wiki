@@ -37,8 +37,6 @@
     "success": true,
     "message": "티켓 조회 성공",
     "data": {
-        "ticketIdx": 2,
-        "userIdx": 1,
         "playTitleKor": "한글제목",
         "playTitleEng": "EngTitle",
         "playDate": "2021.07.30",
@@ -49,8 +47,6 @@
         "playSeller": "예스24",
         "playReview": "여기는 후기가 줄글로 줄줄 들어가겠쥬",
         "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_115317_144640108565.PNG?alt=media",
-        "isDeleted": false,
-        "updatedAt": "2022-02-09T15:00:00.000Z"
     }
 }
 ```
