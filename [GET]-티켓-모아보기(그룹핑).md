@@ -39,7 +39,6 @@
     "data": [
         {
             "playTitleKor": "키다리아저씨",
-            "playTitleEng": "Eng"
             "ticletList" : [
               {
                 "ticketIdx": 4,
@@ -55,7 +54,6 @@
         },
         {
             "playTitleKor": "해적",
-            "playTitleEng": "Eng",
             "ticletList" : [
               {
                 "ticketIdx": 6,
