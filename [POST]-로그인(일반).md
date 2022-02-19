@@ -38,14 +38,14 @@
 
 ```javascript
 {
-    "user_id" : STRING
-    "user_password" : STRING
+    "id" : STRING
+    "password" : STRING
 }
 ```
 
 * 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
-* user_id : 유저의 아이디
-* user_password : 유저의 비밀번호
+* id : 유저의 아이디
+* password : 유저의 비밀번호
 
 
 <br>
