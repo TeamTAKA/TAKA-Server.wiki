@@ -51,8 +51,24 @@
 {
     "status": 200,
     "success": true,
-    "message": "검색 성공",
-    "data" : 작업중
+    "message": "티켓 검색 성공",
+    "data": [
+        {
+            "ticketIdx": 4,
+            "playDate": "2021.02.10",
+            "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125359_343173900761.PNG?alt=media"
+        },
+        {
+            "ticketIdx": 5,
+            "playDate": "2021.03.15",
+            "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125442_913684501790.PNG?alt=media"
+        },
+        {
+            "ticketIdx": 7,
+            "playDate": "2021.07.30",
+            "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125528_182167339369.PNG?alt=media"
+        }
+    ]
 }
 ```
 
