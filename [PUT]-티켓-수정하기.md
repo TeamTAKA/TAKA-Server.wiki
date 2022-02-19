@@ -67,8 +67,6 @@
     "success": true,
     "message": "티켓 수정 성공",
     "data": {
-        "ticketIdx": 1,
-        "userIdx": 1,
         "playTitleKor": "바꾼 제목",
         "playTitleEng": "Orphans",
         "playDate": "2021.07.30",
@@ -79,8 +77,6 @@
         "playSeller": "랄랄루",
         "playReview": "수정한 리뷰 정보",
         "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_122204_999034842824.PNG?alt=media",
-        "isDeleted": false,
-        "updatedAt": "2022-02-09T15:00:00.000Z"
     }
 }
 ```
