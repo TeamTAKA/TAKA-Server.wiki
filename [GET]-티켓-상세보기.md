@@ -37,16 +37,17 @@
     "success": true,
     "message": "티켓 조회 성공",
     "data": {
-        "playTitleKor": "한글제목",
-        "playTitleEng": "EngTitle",
-        "playDate": "2021.07.30",
+        "playTitleKor": "키다리아저씨",
+        "playTitleEng": "Eng",
+        "playDate": "2021.03.15",
         "playTime": "20:00",
-        "playHall": "공연장 이름 3관",
-        "playSeat": "E열 5번",
-        "playCast": "배우1, 배우2, 배우3",
+        "playHall": "백암아트홀",
+        "playSeat": "F열",
+        "playCast": "유리아, 송원",
         "playSeller": "예스24",
-        "playReview": "여기는 후기가 줄글로 줄줄 들어가겠쥬",
-        "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_115317_144640108565.PNG?alt=media",
+        "playReview": "리뷰를 한번 적어봅시다..",
+        "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125442_913684501790.PNG?alt=media",
+        "playCount": 3
     }
 }
 ```
