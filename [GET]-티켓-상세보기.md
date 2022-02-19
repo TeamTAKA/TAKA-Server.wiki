@@ -41,7 +41,7 @@
         "userIdx": 1,
         "playTitleKor": "한글제목",
         "playTitleEng": "EngTitle",
-        "playDate": "07/30",
+        "playDate": "2021.07.30",
         "playTime": "20:00",
         "playHall": "공연장 이름 3관",
         "playSeat": "E열 5번",
