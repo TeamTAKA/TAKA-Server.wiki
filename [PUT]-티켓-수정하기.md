@@ -71,7 +71,7 @@
         "userIdx": 1,
         "playTitleKor": "바꾼 제목",
         "playTitleEng": "Orphans",
-        "playDate": "07/30",
+        "playDate": "2021.07.30",
         "playTime": "20:00",
         "playHall": "바뀐",
         "playSeat": "정보로",
