@@ -38,28 +38,33 @@
     "message": "전체 티켓 조회 성공",
     "data": [
         {
-            "playTitleKor": "키다리아저씨",
-            "ticletList" : [
-              {
-                "ticketIdx": 4,
-                "playDate": "02/10",
-                "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125359_343173900761.PNG?alt=media",
-              },
-              {
-                "ticketIdx": 5,
-                "playDate": "02/18",
-                "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125359_343173900761.PNG?alt=media",
-              }
+            "playTitleKor": "해적",
+            "ticketList": [
+                {
+                    "ticketIdx": 6,
+                    "playDate": "2021.04.12",
+                    "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125528_182167339369.PNG?alt=media"
+                }
             ]
         },
         {
-            "playTitleKor": "해적",
-            "ticletList" : [
-              {
-                "ticketIdx": 6,
-                "playDate": "03/11",
-                "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125359_343173900761.PNG?alt=media",
-              },
+            "playTitleKor": "키다리아저씨",
+            "ticketList": [
+                {
+                    "ticketIdx": 4,
+                    "playDate": "2021.02.10",
+                    "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125359_343173900761.PNG?alt=media"
+                },
+                {
+                    "ticketIdx": 5,
+                    "playDate": "2021.03.15",
+                    "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125442_913684501790.PNG?alt=media"
+                },
+                {
+                    "ticketIdx": 7,
+                    "playDate": "2021.07.30",
+                    "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125528_182167339369.PNG?alt=media"
+                }
             ]
         }
     ]
