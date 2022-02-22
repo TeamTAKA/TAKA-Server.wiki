@@ -15,6 +15,18 @@
 <br>
 <br>
 
+### Request Header
+
+```
+{
+    "Content-Type": "application/json"
+    "accesstoken" : 로그인했을 때 받은 토큰 보내주시면 됩니다.
+}
+```
+
+<br>
+<br>
+
 
 ### Request Query
 
