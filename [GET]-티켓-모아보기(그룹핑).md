@@ -10,17 +10,19 @@
 
 | Method |     URL      |                    기능                    |
 | :----: | :-----------: | :-----------------------------------------: |
-|  GET   | /ticket/listGroup/:userIdx | 해당 유저의 전체 티켓을 리스트 형식으로 보여줍니다. |
+|  GET   | /ticket/listGroup | 해당 유저의 전체 티켓을 리스트 형식으로 보여줍니다. |
 
 <br>
 <br>
 
+### Request Header
 
-### Request Query
-
-| key       | 설명             | 타입 | 비고     |
-| --------- | ---------------- | ---- | -------- |
-| :user_idx | 각 유저의 고유번호 | INT  | NOT NULL |
+```
+{
+    "Content-Type": "application/json"
+    "accesstoken" : 로그인했을 때 받은 토큰 보내주시면 됩니다.
+}
+```
 
 <br>
 <br>
