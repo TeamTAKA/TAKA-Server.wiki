@@ -64,7 +64,7 @@
     "message": "로그인 성공",
     "data": {
         "userIdx": 16,
-        "accesstoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Im5ld1Rlc3RlciIsImhhc2hlZCI6IjZhYjdmNGQwZWY1YTlmZjU5ODg1YTUzNzY5NGMyZjQ2NDg5MDE5M2RhMWMxNGE2OTIxNzk0NzI3NjYzZDk0MTIiLCJ1c2VySWR4IjoxNiwiaWF0IjoxNjQ1NTMwNTEyLCJleHAiOjE2NDgxMjI1MTIsImlzcyI6InRha2EifQ.1xgNdfPUy4_-OWv_GiBJY3pIDv662mD3tP5NfGMls4c"
+        "accesstoken": "eyJhbGcCJ9.eyJpZCI6Im5ld1Rlc3RlciIsIasdjkflwpaskdflmZjU5ODg1YTUzNzY5NGMyZjQ2NDg5MDE5M2RhMWMxNGE2OTIxNzk0NzI3NjYzZDk0MTIiLCJ1c2VySWR4IjoxNiwiaWF0IjoxNjQ1NTMwNTEyLCJleHAiOjE2NDgasdfjkasfPUy4_-OWv_GiBJY3pIDv662mD3tP5NfGMls4c"
     }
 }
 ```
