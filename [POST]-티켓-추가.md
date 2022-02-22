@@ -20,6 +20,7 @@
 ```
 {
     "Content-Type": "application/json"
+    "accesstoken" : 로그인했을 때 받은 토큰 보내주시면 됩니다.
 }
 ```
 
@@ -31,7 +32,6 @@
 
 ```javascript
 {
-   "userIdx": INT,
    "img": STRING,
    "titleKor": STRING,
    "titleEng": STRING,
@@ -44,7 +44,6 @@
    "review": STRING,
 }
 ```
-- userIdx: 유저 아이디
 - img: 티켓 이미지(컬럼 이름 상관 없음 파일로 판단해유)
 - titleKor: 공연 이름(한글)
 - titleEng: 공연 이름(영어)
