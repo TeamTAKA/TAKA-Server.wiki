@@ -41,17 +41,17 @@
     "data": [
         {
             "ticketIdx": 2,
-            "ticketImage": "https://taka-image.s3.ap-northeast-2.amazonaws.com/1688736116893.PNG",
-            "ticketTitleEng": "title in English",
-            "ticketTitleKor": "제목입니당",
-            "ticketDate": "2022.01.23"
+            "coverImage": "https://taka-image.s3.ap-northeast-2.amazonaws.com/1688736116893.PNG",
+            "titleEng": "bb",
+            "titleKor": "aa",
+            "date": "cc"
         },
         {
             "ticketIdx": 3,
-            "ticketImage": "https://taka-image.s3.ap-northeast-2.amazonaws.com/1688736751862.PNG",
-            "ticketTitleEng": "title in English",
-            "ticketTitleKor": "예를 들어",
-            "ticketDate": "2022.04.05"
+            "coverImage": "https://taka-image.s3.ap-northeast-2.amazonaws.com/1688736751862.PNG",
+            "titleEng": "bb",
+            "titleKor": "예를 들어",
+            "date": "cc"
         }
     ]
 }
