@@ -10,7 +10,7 @@
 
 | Method |  URL   |                    기능                     |
 | :----: | :-----: | :-----------------------------------------: |
-|  GET  | /auth/checkId/:id | 아이디 중복 확인 |
+|  GET  | /user/checkId/:id | 아이디 중복 확인 |
 
 
 
@@ -51,7 +51,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "사용 가능한 아이디입니다.",
+    "message": "사용할 수 있는 아이디입니다.",
 }
 ```
 
@@ -74,7 +74,7 @@
 2. 아이디 중복
 ```json
 {
-    "status": 202,
+    "status": 403,
     "success": false,
     "message": "이미 사용중인 아이디입니다."
 }
