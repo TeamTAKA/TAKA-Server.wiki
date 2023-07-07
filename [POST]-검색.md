@@ -3,7 +3,7 @@
 <br>
 <br>
 
-![검색](https://user-images.githubusercontent.com/55133871/137658271-5f0b52f6-65cd-4819-879e-c26ce3f3b6ee.png)
+![serach](https://github.com/TeamTAKA/TAKA-Server/assets/55133871/74b1a75a-f1b3-4d64-8dab-aa211e123d6b)
 
 <br>
 <br>
@@ -23,7 +23,7 @@
 
 ```
 {
- "Content-Type": "application/json"
+ "Content-Type": "text/plain"
 }
 ```
 
@@ -40,7 +40,6 @@
 }
 ```
 
-* url에 한글 들어가는 건 영 아닌 것 같아 POST로 만들었습니다.
 * 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
 * keyword : 검색 키워드
 
@@ -59,19 +58,29 @@
     "message": "티켓 검색 성공",
     "data": [
         {
-            "ticketIdx": 4,
-            "playDate": "2021.02.10",
-            "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125359_343173900761.PNG?alt=media"
+            "titleKor": "시카고",
+            "ticketList": [
+                {
+                    "ticketIdx": 2,
+                    "date": "2021.10.11",
+                    "coverImage": "https://taka-image.s3.ap-northeast-2.amazonaws.com/1688743733411.PNG"
+                }
+            ]
         },
         {
-            "ticketIdx": 5,
-            "playDate": "2021.03.15",
-            "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125442_913684501790.PNG?alt=media"
-        },
-        {
-            "ticketIdx": 7,
-            "playDate": "2021.07.30",
-            "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125528_182167339369.PNG?alt=media"
+            "titleKor": "시카고의 유령",
+            "ticketList": [
+                {
+                    "ticketIdx": 4,
+                    "date": "2022.09.10",
+                    "coverImage": "https://taka-image.s3.ap-northeast-2.amazonaws.com/1688738908333.PNG"
+                },
+                {
+                    "ticketIdx": 6,
+                    "date": "2022.09.11",
+                    "coverImage": "https://taka-image.s3.ap-northeast-2.amazonaws.com/1688742658781.PNG"
+                }
+            ]
         }
     ]
 }
