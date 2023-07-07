@@ -32,7 +32,7 @@
 
 ```javascript
 {
-   "img": STRING,
+   "img": FILE,
    "titleKor": STRING,
    "titleEng": STRING,
    "date": STRING,
