@@ -48,17 +48,17 @@
     "success": true,
     "message": "티켓 조회 성공",
     "data": {
-        "playTitleKor": "키다리아저씨",
-        "playTitleEng": "Eng",
-        "playDate": "2021.03.15",
-        "playTime": "20:00",
-        "playHall": "백암아트홀",
-        "playSeat": "F열",
-        "playCast": "유리아, 송원",
-        "playSeller": "예스24",
-        "playReview": "리뷰를 한번 적어봅시다..",
-        "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125442_913684501790.PNG?alt=media",
-        "playCount": 3
+        "titleKor": "키다리아저씨",
+        "titleEng": "Eng",
+        "date": "2021.03.15",
+        "time": "20:00",
+        "hall": "백암아트홀",
+        "seat": "F열",
+        "cast": "유리아, 송원",
+        "seller": "예스24",
+        "review": "리뷰를 한번 적어봅시다..",
+        "coverImage": "https://taka-image.s3.ap-northeast-2.amazonaws.com/1688736751862.PNG",
+        "count": 2
     }
 }
 ```
