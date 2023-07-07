@@ -63,8 +63,8 @@
     "success": true,
     "message": "로그인 성공",
     "data": {
-        "userIdx": 16,
-        "accesstoken": "eyJhbGcCJ9.eyJpZCI6Im5ld1Rlc3RlciIsIasdjkflwpaskdflmZjU5ODg1YTUzNzY5NGMyZjQ2NDg5MDE5M2RhMWMxNGE2OTIxNzk0NzI3NjYzZDk0MTIiLCJ1c2VySWR4IjoxNiwiaWF0IjoxNjQ1NTMwNTEyLCJleHAiOjE2NDgasdfjkasfPUy4_-OWv_GiBJY3pIDv662mD3tP5NfGMls4c"
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjM3LCJpZCI6Im5ld2lkZ2FuemkiLCJpYXQiOjE2ODg3NjIxMDIsImV4cCI6MTY4ODc2NTcwMiwiaXNzIjoidGFrYSJ9.LCuVXDk936K45m5ttZgXj2ZYj8gT42Z_9_YLfZDp9x4",
+        "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjM3LCJpZCI6Im5ld2lkZ2FuemkiLCJpYXQiOjE2ODg3NjIxMDIsImV4cCI6MTY4OTM2NjkwMiwiaXNzIjoidGFrYSJ9.cEEy4zRENTmF0yVe_qJGc602WJnjBer28OxIZ4E1nRw"
     }
 }
 ```
