@@ -10,7 +10,7 @@
 
 | Method |     URL      |                    기능                    |
 | :----: | :-----------: | :-----------------------------------------: |
-|  GET   | /ticket/list | 해당 유저의 전체 티켓을 리스트 형식으로 보여줍니다. |
+|  GET   | /ticket | 해당 유저의 전체 티켓을 리스트 형식으로 보여줍니다. |
 
 <br>
 <br>
@@ -40,28 +40,18 @@
     "message": "전체 티켓 조회 성공",
     "data": [
         {
-            "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125359_343173900761.PNG?alt=media",
-            "playTitleEng": "Eng",
-            "playTitleKor": "키다리아저씨",
-            "playDate": "2021.02.10"
+            "ticketIdx": 2,
+            "ticketImage": "https://taka-image.s3.ap-northeast-2.amazonaws.com/1688736116893.PNG",
+            "ticketTitleEng": "title in English",
+            "ticketTitleKor": "제목입니당",
+            "ticketDate": "2022.01.23"
         },
         {
-            "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125442_913684501790.PNG?alt=media",
-            "playTitleEng": "Eng",
-            "playTitleKor": "키다리아저씨",
-            "playDate": "2021.03.15"
-        },
-        {
-            "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125528_182167339369.PNG?alt=media",
-            "playTitleEng": "Eng",
-            "playTitleKor": "해적",
-            "playDate": "2021.04.12"
-        },
-        {
-            "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_125619_893909351702.PNG?alt=media",
-            "playTitleEng": "Eng",
-            "playTitleKor": "키다리아저씨",
-            "playDate": "2021.05.11"
+            "ticketIdx": 3,
+            "ticketImage": "https://taka-image.s3.ap-northeast-2.amazonaws.com/1688736751862.PNG",
+            "ticketTitleEng": "title in English",
+            "ticketTitleKor": "예를 들어",
+            "ticketDate": "2022.04.05"
         }
     ]
 }
