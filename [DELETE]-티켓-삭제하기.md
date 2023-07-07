@@ -11,7 +11,7 @@
 
 | Method | URL                    | 기능                          |
 | ------ | ----------------------- | ----------------------------- |
-| DELETE | /ticket/:ticket_idx | 선택한 티켓을 삭제합니다. |
+| DELETE | /ticket/detail/:ticket_idx | 선택한 티켓을 삭제합니다. |
 
 <br>
 <br>
