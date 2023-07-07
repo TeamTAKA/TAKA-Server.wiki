@@ -1,3 +1,5 @@
+## 체크 표시 달았더니 또 링크가 달라짐 ㅡㅡ... 우측 네비바로 이동해주세요 🙇‍♀️
+
 #### 🎫티켓 관련 API
 * [[POST] 티켓 추가](https://github.com/TeamTAKA/TAKA-Server/wiki/%5BPOST%5D-%ED%8B%B0%EC%BC%93-%EC%B6%94%EA%B0%80)
 * [[GET] 티켓 상세 보기](https://github.com/TeamTAKA/TAKA-Server/wiki/%5BGET%5D-%ED%8B%B0%EC%BC%93-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
