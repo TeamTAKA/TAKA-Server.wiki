@@ -61,10 +61,10 @@
 {
     "status": 200,
     "success": true,
-    "message": "회원 가입 성공",
+    "message": "일반 회원가입 성공",
     "data": {
-        "userIdx": 1,
-        "accesstoken": "eyJhbGcCJ9.eyJpZCI6Im5ld1Rlc3RlciIsIasdjkflwpaskdflmZjU5ODg1YTUzNzY5NGMyZjQ2NDg5MDE5M2RhMWMxNGE2OTIxNzk0NzI3NjYzZDk0MTIiLCJ1c2VySWR4IjoxNiwiaWF0IjoxNjQ1NTMwNTEyLCJleHAiOjE2NDgasdfjkasfPUy4_-OWv_GiBJY3pIDv662mD3tP5NfGMls4c"
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMyLCJpZCI6ImdkZHFhYWdnZyIsImlhdCI6MTY4ODc1NzYyNiwiZXhwIjoxNjg4NzYxMjI2LCJpc3MiOiJjeWgifQ.qqJdEwlgFVSVlWmbX7poDu9MYv1e2MRrVovuk2Dae7I",
+        "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMyLCJpZCI6ImdkZHFhYWdnZyIsImlhdCI6MTY4ODc1NzYyNiwiZXhwIjoxNjg5MzYyNDI2LCJpc3MiOiJjeWgifQ.FuPhmoRKZpRN66joHoA0uwpjwRXPk6O2PGR681_EkZE"
     }
 }
 ```
