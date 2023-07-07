@@ -78,18 +78,6 @@
     "status": 200,
     "success": true,
     "message": "티켓 수정 성공",
-    "data": {
-        "playTitleKor": "바꾼 제목",
-        "playTitleEng": "Orphans",
-        "playDate": "2021.07.30",
-        "playTime": "20:00",
-        "playHall": "바뀐",
-        "playSeat": "정보로",
-        "playCast": "넘어옵니다",
-        "playSeller": "랄랄루",
-        "playReview": "수정한 리뷰 정보",
-        "playImage": "https://firebasestorage.googleapis.com/v0/b/taka-1dd38.appspot.com/o/20220210_122204_999034842824.PNG?alt=media",
-    }
 }
 ```
 
