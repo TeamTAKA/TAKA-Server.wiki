@@ -74,7 +74,7 @@
 2. 아이디 중복
 ```json
 {
-    "status": 403,
+    "status": 400,
     "success": false,
     "message": "이미 사용중인 아이디입니다."
 }
