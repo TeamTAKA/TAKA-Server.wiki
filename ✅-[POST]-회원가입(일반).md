@@ -61,15 +61,10 @@
 {
     "status": 200,
     "success": true,
-    "message": "일반 회원가입 성공",
-    "data": {
-        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMyLCJpZCI6ImdkZHFhYWdnZyIsImlhdCI6MTY4ODc1NzYyNiwiZXhwIjoxNjg4NzYxMjI2LCJpc3MiOiJjeWgifQ.qqJdEwlgFVSVlWmbX7poDu9MYv1e2MRrVovuk2Dae7I",
-        "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMyLCJpZCI6ImdkZHFhYWdnZyIsImlhdCI6MTY4ODc1NzYyNiwiZXhwIjoxNjg5MzYyNDI2LCJpc3MiOiJjeWgifQ.FuPhmoRKZpRN66joHoA0uwpjwRXPk6O2PGR681_EkZE"
-    }
+    "message": "일반 회원가입 성공"
 }
 ```
 
-**ㅤ**
 
 <br>
 
