@@ -23,7 +23,8 @@
 
 ```
 {
- "Content-Type": "application/json"
+    "Content-Type": "multipart/form-data"
+    "accesstoken" : 로그인했을 때 받은 토큰 보내주시면 됩니다.
 }
 ```
 
