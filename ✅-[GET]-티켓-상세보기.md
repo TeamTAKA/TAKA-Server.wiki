@@ -48,6 +48,7 @@
     "success": true,
     "message": "티켓 조회 성공",
     "data": {
+        "ticketIdx": 10,
         "titleKor": "키다리아저씨",
         "titleEng": "Eng",
         "date": "2021.03.15",
