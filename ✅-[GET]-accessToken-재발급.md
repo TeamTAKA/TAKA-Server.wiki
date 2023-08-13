@@ -5,7 +5,7 @@
 
 | Method |  URL   |                    기능                     |
 | :----: | :-----: | :-----------------------------------------: |
-|  POST  | /auth/refresh | accesstoken이 만료되어 데이터를 응답받지 못할 경우 토큰 재발급 |
+|  GET  | /auth/refresh | accesstoken이 만료되어 데이터를 응답받지 못할 경우 토큰 재발급 |
 
 
 
